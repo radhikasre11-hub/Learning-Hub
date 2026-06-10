@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Website</title>
+    <!-- <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 10px;
+        }
+
+        #message {
+            font-size: 20px;
+            color: darkblue;
+        }
+
+        .p2 {
+            text-align: left;
+        }
+
+        .p3 {
+            text-align: center;
+        }
+
+        .videos {
+        display: flex; 
+        gap: 80px;
+        }
+  
+        .video-box {
+        text-align: center;
+        }
+
+        .video2 {
+            display: flex;
+            gap: 30px;
+        }
+        
+
+        .video-box2{
+            text-align: center;
+        }
+
+
+        /* .p5 {
+        text-align: center;
+        } */
+
+
+    </style> -->
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-shadow: 2px 2px 5px white;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#message {
+    font-size: 20px;
+    color: darkblue;
+    font-weight: bold;
+}
+
+.videos,
+.videos2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.video-box,
+.video-box2 {
+    /* background: white; */
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+ .video2 {
+    display: flex;
+    gap: 30px;
+    padding-left: 300px;
+}
+        
+
+ .video-box2{
+    text-align: center;
+}
+
+
+.video-box:hover,
+.video-box2:hover {
+    transform: translateY(-8px);
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: darkblue;
+    margin: 10px;
+}
+
+a:hover {
+    color: red;
+}
+
+#clock {
+    font-size: 24px;
+    font-weight: bold;
+    color: darkred;
+    margin: 15px;
+}
+
+.dark {
+    background: #222;
+    color: white;
+}
+
+.dark .video-box,
+.dark .video-box2 {
+    background: #333;
+    color: white;
+}
+</style>
+
+</head>
+<body>
+
+    <h1>🚀 Coding Learning Hub</h1>
+
+    <p>Click the button to interact!</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="message"></p>
+
+    <h2 id="clock"></h2>
+
+<button onclick="darkMode()">🌙 Dark Mode</button>
+    <!-- <h2>Useful Links To Upskill</h2> -->
+
+    <a href="https://www.google.com" target="_blank">Google</a> |
+    <a href="https://www.youtube.com" target="_blank">YouTube</a> |
+    <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+
+    <h3>📚 Learn Programming Free</h3>
+<p>Explore the best tutorials for HTML, CSS, JavaScript and Python.</p>
+    <div class="videos">
+        <div class="video-box">
+            <p class="p2">To learn CSS, visit:</p>
+    <iframe width="325" height="225" src="https://www.youtube.com/embed/ESnrn1kAD4E?si=bHP6so1bT35GBB-w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+     <div class="video-box">
+    <p class="p3">
+        To learn HTML, visit:
+    </p>
+
+        <iframe width="325" height="225" src="https://www.youtube.com/embed/HcOc7P5BMi4?si=k_EYg7GzAFqQW7VO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-box">
+        <p class="p4">To learn JavaScript, visit:</p>
+        <iframe width="325" height="225" src="https://www.youtube.com/embed/VlPiVmYuoqw?si=SWcpw6FABWR0LF_C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    </div>
+
+    <div class="video2">
+        <div class="video-box2">
+            <p class="p5"> To learn Python, visit </p>
+           <iframe width="325" height="225" src="https://www.youtube.com/embed/ERCMXc8x7mc?si=6e1OfF_668fAF6xz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+       
+           <div class="video-box2">
+            <p class="p5">Python from Code With Harry</p>
+           <iframe width="325" height="225" src="https://www.youtube.com/embed/UrsmFxEIp5k?si=HY0SC7lEfAu4ZJJ9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+        <script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+    "🎉 Welcome to the Learning Hub!";
+}
+
+function darkMode() {
+    document.body.classList.toggle("dark");
+}
+
+function updateClock() {
+    const now = new Date();
+    document.getElementById("clock").innerHTML =
+    now.toLocaleTimeString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+    
+
+</body>
+</html>
